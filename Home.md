@@ -1,45 +1,33 @@
 Welcome to the MongeAmpere wiki!
 
-# Installation with Ubuntu
+## Building
 
-## Installation of dependences
-
-``` sh
-sudo apt-get install cmake-curses-gui
-sudo apt-get install libeigen3-dev
-sudo apt-get install cimg-dev
-sudo apt-get install libsuitesparse-dev
-sudo apt-get install libboost-all-dev
-sudo apt-get install libcgal-dev>
-```
-
-## Configuration and building
-
-Create a temporary folder:
+Once you have all the dependencies, building should be rather straightforward. Create a out-of-source build folder:
 
 ``` sh
 cd path/to/MongeAmpere/..
-mkdir buildMA
-cd buildMA
+mkdir MongeAmpere-build
+cd MongeAmpere-build
 ```
 
-Configure:
+Configure and build:
 
 ``` sh
-ccmake ../MongeAmpere
+cmake ../MongeAmpere
 ```
-
-Then type successively c, c, g in ccmake to configure MongeAmpere. Then build it:
 
 ``` sh
 make
 ```
 
-# For old systems
+## Installating dependencies on a recent Debian/Ubuntu
 
-For older Ubuntu versions or systems where you are not root, the sources may not be up to date. You can install the missing dependences localy via homebrew for linux, which has is own sources.
+``` sh
+sudo apt-get install cmake-curses-gui libeigen3-dev cimg-dev libsuitesparse-dev libboost-all-dev libcgal-dev
+```
 
-## Dependences of homebrew
+## Installing dependences via homebrew
+For MacOs X, older Linux versions or systems where you are not root, the sources may not be up to date. You can install the missing dependences localy via homebrew/linuxbrew, which provides up-to-date versions of the necessary libraries. To install homebrew/linuxbrew, check their webpage: [homebrew](http://brew.sh/)[linuxbrew](https://github.com/Homebrew/linuxbrew).
 
 ``` sh
 sudo apt-get install build-essential curl git m4 ruby texinfo libbz2-dev libcurl4-openssl-dev libexpat-dev libncurses-dev zlib1g-dev
