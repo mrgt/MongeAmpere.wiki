@@ -1,4 +1,4 @@
-## Installating dependencies on Debian/Ubuntu
+## Installing dependencies on Debian/Ubuntu
 If your distribution is sufficiently recent, you can simply run :
 ``` sh
 sudo apt-get install cmake libeigen3-dev cimg-dev libsuitesparse-dev libboost-all-dev libcgal-dev
