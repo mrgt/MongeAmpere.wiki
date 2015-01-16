@@ -1,6 +1,10 @@
 Welcome to the MongeAmpere wiki!
 
-Once you have all the dependencies, as explained [here](InstallingDependencies), building is rather straightforward. Create a out-of-source build folder:
+Once you have all the dependencies, as explained [here](InstallingDependencies), building is rather straightforward. 
+``` sh
+git clone https://github.com/mrgt/MongeAmpere.git
+```
+Then create a out-of-source build folder:
 
 ``` sh
 cd path/to/MongeAmpere/..
