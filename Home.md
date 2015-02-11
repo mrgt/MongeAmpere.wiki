@@ -8,8 +8,7 @@ Then create a out-of-source build folder:
 
 ``` sh
 cd path/to/MongeAmpere/..
-mkdir MongeAmpere-build
-cd MongeAmpere-build
+mkdir MongeAmpere-build && cd MongeAmpere-build
 ```
 
 Configure and build:
